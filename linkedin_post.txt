@@ -1,0 +1,25 @@
+Stop wasting hours matching social copy to graphic templates.
+Creating visual content manually is a slow, repetitive process.
+
+Most creators write text first, then open design software to manually replicate the layout.
+Doing this for every post drains your energy and wastes valuable focus.
+
+You can connect the Canva MCP server to Antigravity IDE directly.
+This connection links your development environment to your design assets.
+
+We created two specialized skill files to govern the generation process.
+The first skill structures the writing, while the second defines the visual system.
+
+A single pipeline prompt orchestrates both files to execute the workflow.
+The system automatically drafts the copy and generates the corresponding graphic.
+
+This workflow reduces creation time from 45 minutes down to 10 seconds.
+You get a complete LinkedIn post and a polished Canva image instantly.
+
+Automating production lets you focus on strategy instead of manual resizing.
+Consistency across all channels becomes effortless when code handles the styling.
+
+The formula is simple and repeatable for any content format.
+You follow three simple steps: → Connect API → Define Skills → Run Pipeline
+
+Will you try this automated approach for your next project?
